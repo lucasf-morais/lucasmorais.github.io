@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<!-- Página única de projeto: o conteúdo vem de assets/js/projetos.js,
+     escolhido pelo endereço (projeto.html?p=01). Não é preciso editar este arquivo. -->
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#141516">
+<title>Projeto — Lucas Fabricio Morais</title>
+<meta name="description" content="Projetos de infraestrutura de TI de Lucas Fabricio Morais, apresentados em fotografias com legendas curtas.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projetos — Lucas Fabricio Morais">
+<meta property="og:description" content="Projetos de infraestrutura de TI de Lucas Fabricio Morais, apresentados em fotografias com legendas curtas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141516'/%3E%3Ctext x='10' y='44' font-family='monospace' font-size='34' font-weight='700' fill='%233ddc6e'%3E%3E_%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preload" href="../assets/fonts/barlow-sc-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/projetos.js" defer></script>
+<script src="../assets/js/galeria.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">pular para o conteúdo</a>
+<div class="wrap">
+<header class="site-header">
+  <a class="brand" href="../index.html">Lucas Fabricio Morais</a>
+  <nav class="site-nav" aria-label="Principal">
+    <a href="../index.html" data-page="inicio">Início</a>
+    <a href="index.html" data-page="projetos">Projetos</a>
+    <a href="../presenca/index.html" data-page="presenca">Presença</a>
+    <a href="../index.html#contato">Contato</a>
+  </nav>
+  <button type="button" class="theme" id="theme" aria-label="Mudar para o tema claro">[ claro ]</button>
+</header>
+
+<main id="conteudo" data-page="projetos">
+
+<div class="page-head" id="cabecalho">
+  <div class="trail">
+    <a class="voltar" href="index.html" aria-label="Voltar para projetos">voltar</a>
+    <p class="path"><a href="../index.html">início</a> / <a href="index.html">projetos</a> / <span class="crumb"></span></p>
+  </div>
+  <p class="ident"></p>
+  <h1>Projeto</h1>
+  <p class="lede"><noscript>Esta página precisa de JavaScript para exibir o projeto.</noscript></p>
+  <dl class="meta"></dl>
+</div>
+
+<div id="projeto">
+  <section aria-labelledby="h-fotos">
+    <div class="section-head"><h2 id="h-fotos">Imagens</h2></div>
+    <div class="records" id="fotos"></div>
+  </section>
+
+  <section id="materiais" aria-labelledby="h-materiais" hidden>
+    <div class="section-head"><h2 id="h-materiais">Materiais</h2></div>
+    <div class="files"></div>
+  </section>
+</div>
+
+<p class="back"><a class="cmd" href="index.html">voltar para projetos</a></p>
+
+</main>
+
+<footer class="site-footer slim">
+  <div class="colophon"><span>Lucas Fabricio Morais · Infraestrutura e Operações de TI</span><span>rev: 2026-12</span></div>
+</footer>
+</div>
+
+<dialog class="lightbox" id="ampliar" aria-label="Foto ampliada">
+  <div class="lb-frame">
+    <img alt="">
+    <div class="lb-bar">
+      <p class="lb-cap"><span class="lb-n"></span><span class="lb-side"></span><span class="lb-text"></span></p>
+      <div class="lb-actions">
+        <button type="button" class="btn" data-go="-1">anterior</button>
+        <button type="button" class="btn" data-go="1">próxima</button>
+        <button type="button" class="btn" data-close>fechar</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
