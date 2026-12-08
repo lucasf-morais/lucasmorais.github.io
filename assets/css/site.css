@@ -185,20 +185,6 @@ details[open] .tree li{animation:itemIn .4s ease-out both;animation-delay:calc(v
 .ptitle::before{content:"#";flex:none;color:var(--accent);font-family:var(--mono);font-weight:400;margin-right:10px}
 .pdesc{color:var(--muted);font-size:16px;margin:0 0 0 22px}
 
-/* ---------- 11 / presença (cards de link) ----------
-   O LED único indica "link ativo". */
-.link-card{display:flex;flex-direction:column;gap:8px;padding:26px 32px;color:inherit;text-decoration:none;transition:border-color .2s,box-shadow .2s}
-.link-card:hover,.link-card:focus-visible{border-color:var(--line2);box-shadow:0 12px 28px var(--liftc)}
-.link-card .lc-head{display:flex;justify-content:space-between;align-items:center;gap:16px}
-.lc-name{font-family:var(--title);font-size:22px;font-weight:600;line-height:1.2}
-.lc-name::before{content:"/";color:var(--accent);font-family:var(--mono);font-weight:400;margin-right:10px;display:inline-block;transition:transform .28s}
-.link-card:hover .lc-name::before{transform:translateX(4px)}
-.lc-desc{color:var(--muted);margin-left:22px}
-.lc-url{font-family:var(--mono);font-size:14px;color:var(--accent);margin-left:22px}
-.lc-url::before{content:"> ";color:var(--dim)}
-.link-card .leds i{animation:dim 9s infinite}
-.grid-2 .link-card:nth-child(2) .leds i{animation-delay:-5s;animation-duration:12s}
-
 /* ---------- 12 / rodapé e contato ---------- */
 .site-footer{padding:56px 0 40px;text-align:center}
 .site-footer h2{margin-bottom:22px}
@@ -371,7 +357,7 @@ details[open] .tree li{animation:itemIn .4s ease-out both;animation-delay:calc(v
   .skill-name{font-size:20px}
   .right .leds{padding:6px 2px;margin-right:8px}
   .tree{padding:0 24px 22px 42px}
-  .card,.link-card{padding:24px 26px}
+  .card{padding:24px 26px}
   .section-foot{text-align:left}
 }
 @media (max-width:400px){
